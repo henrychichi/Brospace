@@ -1,0 +1,7 @@
+{
+  "name": "BrotherSpace",
+  "description": "A safe, minimal, text-based anonymous social space for men to share problems and receive supportive replies.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
